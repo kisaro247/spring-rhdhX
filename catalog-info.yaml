@@ -1,0 +1,19 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: spring-rhdhX
+  annotations:
+    github.com/project-slug: kisaro247/spring-rhdhX
+    backstage.io/kubernetes-id: springboot-demo
+    backstage.io/kubernetes-namespace: demo-project
+    backstage.io/kubernetes-label-selector: 'app=springboot-demo'
+  tags:
+    - springboot
+    - api
+    - microservice
+spec:
+  type: service
+  lifecycle: experimental
+  providesApis:
+    - spring-rhdhX-api
